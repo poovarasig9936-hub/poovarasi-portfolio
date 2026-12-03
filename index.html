@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal Portfolio Website of Poovarasi G, Computer Science student and Aspiring Software Developer."
+  />
+  <title>Poovarasi G | Aspiring Software Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav__brand" aria-label="Poovarasi G Home">
+        <span class="nav__logo-mark" aria-hidden="true">PG</span>
+        <span class="nav__brand-text">Poovarasi G<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle Dark / Light Theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HOME / HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+      <div class="hero__bg-glow hero__bg-glow--1" aria-hidden="true"></div>
+      <div class="hero__bg-glow hero__bg-glow--2" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Computer Science Student</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Poovarasi G</span>
+          </h1>
+          <p class="hero__subtitle">Aspiring Software Developer</p>
+
+          <!-- EDIT HERE: Customize your short introduction if needed -->
+          <p class="hero__description">
+            I am a Computer Science student passionate about programming, problem solving,
+            and building clean, user-friendly software solutions while continuously
+            strengthening my foundations in software development.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="profile-card">
+            <div class="profile-card__header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="profile-card__filename">portfolio.js</span>
+            </div>
+            <div class="profile-card__body">
+              <div class="avatar-ring" aria-hidden="true">
+                <span class="avatar-initials">PG</span>
+              </div>
+              <pre class="code-snippet"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-str">"Poovarasi G"</span>,
+  <span class="code-prop">role</span>: <span class="code-str">"Aspiring Software Developer"</span>,
+  <span class="code-prop">field</span>: <span class="code-str">"Computer Science"</span>,
+  <span class="code-prop">focus</span>: [<span class="code-str">"Programming"</span>, <span class="code-str">"Web"</span>, <span class="code-str">"DSA"</span>]
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME SECTION ==================== -->
+    <section class="about section section--alt" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Introduction</span>
+          <h2 class="section__title">About Me</h2>
+          <p class="section__subtitle">
+            Getting to know my academic background, mindset, and career direction.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__card card reveal">
+            <h3 class="about__heading">Who I Am</h3>
+            <!-- EDIT HERE: Update these paragraphs anytime with your personal story -->
+            <p class="about__text">
+              I am <strong>Poovarasi G</strong>, a Computer Science student with a strong
+              interest in software development and programming. I enjoy breaking down
+              problems logically and translating ideas into working, structured code.
+            </p>
+            <p class="about__text">
+              Throughout my learning journey, I have been focused on building a solid
+              foundation in core computer science concepts, writing clean web interfaces,
+              and practicing Data Structures and Algorithms. My goal is to grow into a
+              dependable software developer who contributes to meaningful, reliable, and
+              well-crafted software applications.
+            </p>
+          </div>
+
+          <div class="about__highlights reveal">
+            <div class="highlight-item card">
+              <div class="highlight-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Software Development</h4>
+                <p>Building structured code and learning modern development practices.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item card">
+              <div class="highlight-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Continuous Learning</h4>
+                <p>Exploring programming concepts, web technologies, and problem solving.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item card">
+              <div class="highlight-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h4>Career Goal</h4>
+                <p>Preparing for software developer roles through hands-on projects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. EDUCATION SECTION ==================== -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Academic Background</span>
+          <h2 class="section__title">Education</h2>
+          <p class="section__subtitle">
+            My current academic qualification and institution.
+          </p>
+        </div>
+
+        <!--
+          EDIT HERE: Update or add another <article class="timeline__item card"> entry if needed.
+        -->
+        <div class="timeline reveal">
+          <article class="timeline__item card">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__top">
+              <span class="timeline__year">2025 – 2029</span>
+              <span class="placeholder-tag">Undergraduate</span>
+            </div>
+            <h3 class="timeline__degree">B.Tech</h3>
+            <p class="timeline__department">
+              Department of <span>Artificial Intelligence</span>
+            </p>
+            <p class="timeline__institution">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>P.S.R. Engineering College</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. TECHNICAL SKILLS SECTION ==================== -->
+    <section class="skills section section--alt" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Core Competencies</span>
+          <h2 class="section__title">Technical Skills</h2>
+          <p class="section__subtitle">
+            Key technologies and foundational subjects I work with.
+          </p>
+        </div>
+
+        <!--
+          EDIT HERE: Add or edit skill cards below as your skills grow.
+        -->
+        <div class="skills__grid">
+          <article class="skill-card card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">Python</h3>
+            <p class="skill-card__note">Programming &amp; Project Development</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">HTML</h3>
+            <p class="skill-card__note">Semantic Web Page Structure</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">CSS</h3>
+            <p class="skill-card__note">Styling &amp; Responsive Layouts</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">JavaScript</h3>
+            <p class="skill-card__note">Interactive Web Functionality</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="18" cy="6" r="3"></circle>
+                <circle cx="12" cy="18" r="3"></circle>
+                <line x1="8.5" y1="7.5" x2="10.5" y2="15.5"></line>
+                <line x1="15.5" y1="7.5" x2="13.5" y2="15.5"></line>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">Data Structures and Algorithms</h3>
+            <p class="skill-card__note">Problem Solving &amp; Core Logic</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS SECTION ==================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">My Work</span>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__subtitle">
+            Projects I have built, showcasing practical problem solving and software development.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!--
+            EDIT HERE: Project 1 — GLSM Project
+            Update the GitHub link href with the specific repository URL when available.
+          -->
+          <article class="project-card card reveal">
+            <div class="project-card__top">
+              <div class="project-card__folder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <span class="placeholder-tag">Project 01</span>
+            </div>
+
+            <h3 class="project-card__title">GLSM Project</h3>
+
+            <p class="project-card__description">
+              A voice and text-based system that generates program code and displays
+              the output automatically.
+            </p>
+
+            <div class="project-card__tech" aria-label="Technologies used">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">VS Code</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Voice &amp; Text-Based Technology</span>
+            </div>
+
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/"
+                class="btn btn--outline project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!--
+            EDIT HERE: Project 2 — Skill Matching System
+            Update the GitHub link href with the specific repository URL when available.
+          -->
+          <article class="project-card card reveal">
+            <div class="project-card__top">
+              <div class="project-card__folder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <span class="placeholder-tag">Project 02</span>
+            </div>
+
+            <h3 class="project-card__title">Skill Matching System</h3>
+
+            <p class="project-card__description">
+              A web application that compares a user's resume with a job description,
+              identifies matching skills, and highlights the skills they need to learn
+              for the specific job.
+            </p>
+
+            <div class="project-card__tech" aria-label="Technologies used">
+              <span class="tech-tag">Lovable AI</span>
+              <span class="tech-tag">Python</span>
+            </div>
+
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/"
+                class="btn btn--outline project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT SECTION ==================== -->
+    <section class="contact section section--alt" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Get In Touch</span>
+          <h2 class="section__title">Contact Me</h2>
+          <p class="section__subtitle">
+            Feel free to reach out for learning collaborations, internships, or software opportunities.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!--
+            EDIT HERE: Verify your email address and update your GitHub profile URL when ready.
+          -->
+          <div class="contact__info card reveal">
+            <h3>Connect With Me</h3>
+            <p class="contact__intro">
+              Reach out via email or connect with me on LinkedIn and GitHub.
+            </p>
+
+            <div class="contact__list">
+              <div class="contact__item">
+                <div class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="contact__details">
+                  <span class="contact__label">Email</span>
+                  <div class="contact__value-row">
+                    <a href="mailto:poovarasig9936@gmail.com" class="contact__value" id="email-link">
+                      poovarasig9936@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      id="copy-email-btn"
+                      aria-label="Copy email address"
+                      title="Copy email"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact__item">
+                <div class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </div>
+                <div class="contact__details">
+                  <span class="contact__label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/poovarasi-g-bbb026428"
+                    class="contact__value"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin.com/in/poovarasi-g-bbb026428
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact__item">
+                <div class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </div>
+                <div class="contact__details">
+                  <span class="contact__label">GitHub</span>
+                  <a
+                    href="https://github.com/"
+                    class="contact__value"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    github.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact__form card reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              />
+              <span class="form-error" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              />
+              <span class="form-error" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="current-year"></span> Poovarasi G. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      <a href="#home" class="footer__top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    class="scroll-top-btn"
+    id="scroll-top-btn"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
